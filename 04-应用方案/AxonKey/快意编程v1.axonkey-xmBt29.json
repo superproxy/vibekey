@@ -1,0 +1,1928 @@
+{
+  "format": "axonkey-xmBt29",
+  "version": 2,
+  "generatedAt": "2026-11-27T02:29:31.000Z",
+  "appVersion": "1.9.6",
+  "title": "快意编程v1",
+  "activeProfileIds": {
+    "xmBt29": "xmBt29:9aa22044-24e7-4604-878d-2c024223b0c2"
+  },
+  "applicationProfileSwitching": {
+    "xmBt29": true
+  },
+  "profiles": [
+    {
+      "id": "xmBt29:9aa22044-24e7-4604-878d-2c024223b0c2",
+      "name": "快意编程v1-全局",
+      "deviceId": "xmBt29",
+      "applicationIds": [],
+      "keys": {
+        "power": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "voice": {
+          "click": [
+            {
+              "id": "voice-click-win-h",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Win",
+                "H"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "up": {
+          "click": [
+            {
+              "id": "up-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "up"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "left": {
+          "click": [
+            {
+              "id": "left-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Left"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "confirm": {
+          "click": [
+            {
+              "id": "confirm-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Enter"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "right": {
+          "click": [
+            {
+              "id": "right-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Right"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "down": {
+          "click": [
+            {
+              "id": "down-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "down"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "back": {
+          "click": [
+            {
+              "id": "back-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Esc"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "home": {
+          "click": [
+            {
+              "id": "home-click-taskview",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Win",
+                "Tab"
+              ]
+            }
+          ],
+          "doubleClick": [
+            {
+              "id": "home-doubleclick-next",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Alt",
+                "Tab"
+              ]
+            }
+          ],
+          "longPress": [
+            {
+              "id": "home-longpress-prev",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Alt",
+                "Shift",
+                "Tab"
+              ]
+            }
+          ]
+        },
+        "volumeDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "menu": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit0": {
+          "click": [
+            {
+              "id": "digit0-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "0"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit1": {
+          "click": [
+            {
+              "id": "digit1-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "1"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit2": {
+          "click": [
+            {
+              "id": "digit2-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "2"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit3": {
+          "click": [
+            {
+              "id": "digit3-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "3"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit4": {
+          "click": [
+            {
+              "id": "digit4-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "4"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit5": {
+          "click": [
+            {
+              "id": "digit5-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "5"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit6": {
+          "click": [
+            {
+              "id": "digit6-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "6"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit7": {
+          "click": [
+            {
+              "id": "digit7-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "7"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit8": {
+          "click": [
+            {
+              "id": "digit8-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "8"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit9": {
+          "click": [
+            {
+              "id": "digit9-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "9"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "delete": {
+          "click": [
+            {
+              "id": "delete-click-backspace",
+              "enabled": true,
+              "type": "key",
+              "key": "Backspace"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "mute": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "settings": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "m": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        }
+      }
+    },
+    {
+      "id": "xmBt29:ec078dde-6aed-444c-ade9-33fd9638d1a9",
+      "name": "快意编程v1-Grok Bot",
+      "deviceId": "xmBt29",
+      "applicationIds": [
+        "windows:c:\\program files\\grok bot\\grok bot.exe"
+      ],
+      "keys": {
+        "power": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "voice": {
+          "click": [
+            {
+              "id": "voice-click-win-h",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Win",
+                "H"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "up": {
+          "click": [
+            {
+              "id": "up-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "up"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "left": {
+          "click": [
+            {
+              "id": "left-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Alt",
+                "Up"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "confirm": {
+          "click": [
+            {
+              "id": "confirm-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Enter"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "right": {
+          "click": [
+            {
+              "id": "right-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Alt",
+                "Down"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "down": {
+          "click": [
+            {
+              "id": "down-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "down"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "back": {
+          "click": [
+            {
+              "id": "back-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Esc"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "home": {
+          "click": [
+            {
+              "id": "home-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Alt",
+                "Tab"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "menu": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit0": {
+          "click": [
+            {
+              "id": "digit0-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "0"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit1": {
+          "click": [
+            {
+              "id": "digit1-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "1"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit2": {
+          "click": [
+            {
+              "id": "digit2-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "2"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit3": {
+          "click": [
+            {
+              "id": "digit3-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "3"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit4": {
+          "click": [
+            {
+              "id": "digit4-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "4"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit5": {
+          "click": [
+            {
+              "id": "digit5-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "5"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit6": {
+          "click": [
+            {
+              "id": "digit6-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "6"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit7": {
+          "click": [
+            {
+              "id": "digit7-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "7"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit8": {
+          "click": [
+            {
+              "id": "digit8-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "8"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit9": {
+          "click": [
+            {
+              "id": "digit9-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "9"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "delete": {
+          "click": [
+            {
+              "id": "delete-click-backspace",
+              "enabled": true,
+              "type": "key",
+              "key": "Backspace"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "mute": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "settings": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "m": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        }
+      }
+    },
+    {
+      "id": "xmBt29:05b19c86-64a3-43b0-bde4-cc324ad4d17e",
+      "name": "快意编程v1-WorkBuddy",
+      "deviceId": "xmBt29",
+      "applicationIds": [
+        "windows:c:\\users\\59300\\appdata\\local\\programs\\workbuddy\\workbuddy.exe"
+      ],
+      "keys": {
+        "power": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "voice": {
+          "click": [
+            {
+              "id": "voice-click-win-h",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Win",
+                "H"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "up": {
+          "click": [
+            {
+              "id": "up-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "up"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "left": {
+          "click": [
+            {
+              "id": "left-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "["
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "confirm": {
+          "click": [
+            {
+              "id": "confirm-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Enter"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "right": {
+          "click": [
+            {
+              "id": "right-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "]"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "down": {
+          "click": [
+            {
+              "id": "down-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "down"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "back": {
+          "click": [
+            {
+              "id": "back-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Esc"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "home": {
+          "click": [
+            {
+              "id": "home-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Alt",
+                "Tab"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "menu": {
+          "click": [
+            {
+              "id": "menu-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "K"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit0": {
+          "click": [
+            {
+              "id": "digit0-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "0"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit1": {
+          "click": [
+            {
+              "id": "digit1-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "1"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit2": {
+          "click": [
+            {
+              "id": "digit2-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "2"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit3": {
+          "click": [
+            {
+              "id": "digit3-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "3"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit4": {
+          "click": [
+            {
+              "id": "digit4-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "4"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit5": {
+          "click": [
+            {
+              "id": "digit5-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "5"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit6": {
+          "click": [
+            {
+              "id": "digit6-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "6"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit7": {
+          "click": [
+            {
+              "id": "digit7-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "7"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit8": {
+          "click": [
+            {
+              "id": "digit8-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "8"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit9": {
+          "click": [
+            {
+              "id": "digit9-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "9"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "delete": {
+          "click": [
+            {
+              "id": "delete-click-backspace",
+              "enabled": true,
+              "type": "key",
+              "key": "Backspace"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "mute": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "settings": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "m": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        }
+      }
+    },
+    {
+      "id": "xmBt29:e6e36f62-4f2b-4eea-9fd5-4caad85360c1",
+      "name": "快意编程v1-企业微信",
+      "deviceId": "xmBt29",
+      "applicationIds": [
+        "windows:d:\\program files (x86)\\wxwork\\wxwork.exe"
+      ],
+      "keys": {
+        "power": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "voice": {
+          "click": [
+            {
+              "id": "voice-click-win-h",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Win",
+                "H"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "up": {
+          "click": [
+            {
+              "id": "up-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "up"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "left": {
+          "click": [
+            {
+              "id": "left-click-prev-chat",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "Up"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "confirm": {
+          "click": [
+            {
+              "id": "confirm-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Enter"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "right": {
+          "click": [
+            {
+              "id": "right-click-next-chat",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "Down"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "down": {
+          "click": [
+            {
+              "id": "down-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "down"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "back": {
+          "click": [
+            {
+              "id": "back-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Esc"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeUp": {
+          "click": [
+            {
+              "id": "volumeUp-click-prev-nav",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "Shift",
+                "Tab"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "home": {
+          "click": [
+            {
+              "id": "home-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Alt",
+                "Tab"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeDown": {
+          "click": [
+            {
+              "id": "volumeDown-click-next-nav",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "Tab"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "menu": {
+          "click": [
+            {
+              "id": "menu-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "Alt",
+                "F"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit0": {
+          "click": [
+            {
+              "id": "digit0-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "0"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit1": {
+          "click": [
+            {
+              "id": "digit1-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "1"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit2": {
+          "click": [
+            {
+              "id": "digit2-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "2"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit3": {
+          "click": [
+            {
+              "id": "digit3-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "3"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit4": {
+          "click": [
+            {
+              "id": "digit4-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "4"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit5": {
+          "click": [
+            {
+              "id": "digit5-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "5"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit6": {
+          "click": [
+            {
+              "id": "digit6-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "6"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit7": {
+          "click": [
+            {
+              "id": "digit7-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "7"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit8": {
+          "click": [
+            {
+              "id": "digit8-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "8"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit9": {
+          "click": [
+            {
+              "id": "digit9-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "9"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "delete": {
+          "click": [
+            {
+              "id": "delete-click-backspace",
+              "enabled": true,
+              "type": "key",
+              "key": "Backspace"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "mute": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "settings": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "m": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        }
+      }
+    },
+    {
+      "id": "xmBt29:c2bca358-6299-4aef-af2b-4e297676df1f",
+      "name": "快意编程v1-Chrome",
+      "deviceId": "xmBt29",
+      "applicationIds": [
+        "windows:c:\\program files\\google\\chrome\\application\\chrome.exe"
+      ],
+      "keys": {
+        "power": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "voice": {
+          "click": [
+            {
+              "id": "voice-click-win-h",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Win",
+                "H"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "up": {
+          "click": [
+            {
+              "id": "up-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "up"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "left": {
+          "click": [
+            {
+              "id": "left-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "Shift",
+                "Tab"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "confirm": {
+          "click": [
+            {
+              "id": "confirm-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Enter"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "right": {
+          "click": [
+            {
+              "id": "right-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "Tab"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "down": {
+          "click": [
+            {
+              "id": "down-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "down"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "back": {
+          "click": [
+            {
+              "id": "back-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Alt",
+                "Left"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "home": {
+          "click": [
+            {
+              "id": "home-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Alt",
+                "Tab"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "menu": {
+          "click": [
+            {
+              "id": "menu-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "L"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit0": {
+          "click": [
+            {
+              "id": "digit0-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "0"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit1": {
+          "click": [
+            {
+              "id": "digit1-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "1"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit2": {
+          "click": [
+            {
+              "id": "digit2-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "2"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit3": {
+          "click": [
+            {
+              "id": "digit3-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "3"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit4": {
+          "click": [
+            {
+              "id": "digit4-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "4"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit5": {
+          "click": [
+            {
+              "id": "digit5-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "5"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit6": {
+          "click": [
+            {
+              "id": "digit6-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "6"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit7": {
+          "click": [
+            {
+              "id": "digit7-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "7"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit8": {
+          "click": [
+            {
+              "id": "digit8-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "8"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit9": {
+          "click": [
+            {
+              "id": "digit9-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "9"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "delete": {
+          "click": [
+            {
+              "id": "delete-click-backspace",
+              "enabled": true,
+              "type": "key",
+              "key": "Backspace"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "mute": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "settings": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "m": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        }
+      }
+    },
+    {
+      "id": "xmBt29:b1216e2a-b753-4225-8de8-8251638946b7",
+      "name": "快意编程v1-Cursor",
+      "deviceId": "xmBt29",
+      "applicationIds": [
+        "windows:c:\\users\\59300\\appdata\\local\\programs\\cursor\\cursor.exe"
+      ],
+      "keys": {
+        "power": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "voice": {
+          "click": [
+            {
+              "id": "voice-click-win-h",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Win",
+                "H"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "up": {
+          "click": [
+            {
+              "id": "up-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "up"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "left": {
+          "click": [
+            {
+              "id": "left-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "PageUp"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "confirm": {
+          "click": [
+            {
+              "id": "confirm-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Enter"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": [
+            {
+              "id": "confirm-longpress-submit",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "Enter"
+              ]
+            }
+          ]
+        },
+        "right": {
+          "click": [
+            {
+              "id": "right-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "PageDown"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "down": {
+          "click": [
+            {
+              "id": "down-click-wheel",
+              "enabled": true,
+              "type": "wheel",
+              "direction": "down"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "back": {
+          "click": [
+            {
+              "id": "back-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "Esc"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "home": {
+          "click": [
+            {
+              "id": "home-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Alt",
+                "Tab"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "volumeDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "menu": {
+          "click": [
+            {
+              "id": "menu-click-shortcut",
+              "enabled": true,
+              "type": "shortcut",
+              "keys": [
+                "Mod",
+                "P"
+              ]
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit0": {
+          "click": [
+            {
+              "id": "digit0-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "0"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit1": {
+          "click": [
+            {
+              "id": "digit1-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "1"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit2": {
+          "click": [
+            {
+              "id": "digit2-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "2"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit3": {
+          "click": [
+            {
+              "id": "digit3-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "3"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit4": {
+          "click": [
+            {
+              "id": "digit4-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "4"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit5": {
+          "click": [
+            {
+              "id": "digit5-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "5"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit6": {
+          "click": [
+            {
+              "id": "digit6-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "6"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit7": {
+          "click": [
+            {
+              "id": "digit7-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "7"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit8": {
+          "click": [
+            {
+              "id": "digit8-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "8"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "digit9": {
+          "click": [
+            {
+              "id": "digit9-click-key",
+              "enabled": true,
+              "type": "key",
+              "key": "9"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "delete": {
+          "click": [
+            {
+              "id": "delete-click-backspace",
+              "enabled": true,
+              "type": "key",
+              "key": "Backspace"
+            }
+          ],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "mute": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "settings": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelUp": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "channelDown": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        },
+        "m": {
+          "click": [],
+          "doubleClick": [],
+          "longPress": []
+        }
+      }
+    }
+  ],
+  "savedBehaviors": [],
+  "settings": {
+    "enabled": true,
+    "mouseEnabled": true,
+    "showRemoteKeyGrid": true
+  },
+  "device": "xmBt29",
+  "alias": [
+    "chinamobile",
+    "移动高清",
+    "XM-BT-29",
+    "RC-313",
+    "原增强版+数字"
+  ],
+  "baseScheme": "arn9",
+  "voice": {
+    "status": "win-h-toggle",
+    "note": "原增强版：公共键同 arn9（voice.click=Win+H）；增量仅数字区"
+  },
+  "extraButtons": {
+    "digit0-9": "type 0-9",
+    "delete": "Backspace",
+    "mute/settings/channelUp/channelDown/m": "preserve"
+  },
+  "cliButtonIds": {
+    "power": "cmiotA15.power",
+    "voice": "cmiotA15.voice",
+    "up": "cmiotA15.up",
+    "left": "cmiotA15.left",
+    "confirm": "cmiotA15.confirm",
+    "right": "cmiotA15.right",
+    "down": "cmiotA15.down",
+    "back": "cmiotA15.back",
+    "volumeUp": "cmiotA15.volumeUp",
+    "home": "cmiotA15.home",
+    "volumeDown": "cmiotA15.volumeDown",
+    "menu": "cmiotA15.menu",
+    "mute": "cmiotA15.mute",
+    "settings": "cmiotA15.settings",
+    "channelUp": "cmiotA15.channelUp",
+    "channelDown": "cmiotA15.channelDown",
+    "m": "cmiotA15.m",
+    "digit0": "xmBt29.digit0",
+    "digit1": "xmBt29.digit1",
+    "digit2": "xmBt29.digit2",
+    "digit3": "xmBt29.digit3",
+    "digit4": "xmBt29.digit4",
+    "digit5": "xmBt29.digit5",
+    "digit6": "xmBt29.digit6",
+    "digit7": "xmBt29.digit7",
+    "digit8": "xmBt29.digit8",
+    "digit9": "xmBt29.digit9",
+    "delete": "xmBt29.delete"
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "schema": "vibekey.binding/v1",
+  "device": "xmBt29",
+  "alias": ["chinamobile", "移动高清", "XM-BT-29"],
+  "note": "原增强版+数字：应用层键位同 arn9；增量 digit0-9→数字键，delete→Backspace",
+  "L1": [
+    {
+      "profile": "快意编程v1-全局",
+      "button": "voice",
+      "trigger": "click",
+      "action": { "type": "shortcut", "keys": ["Win", "H"] }
+    },
+    {
+      "profile": "快意编程v1-全局",
+      "button": "home",
+      "trigger": "click",
+      "action": { "type": "shortcut", "keys": ["Win", "Tab"] }
+    },
+    {
+      "profile": "快意编程v1-全局",
+      "button": "home",
+      "trigger": "longPress",
+      "action": { "type": "shortcut", "keys": ["Alt", "Shift", "Tab"] }
+    },
+    {
+      "profile": "快意编程v1-全局",
+      "button": "home",
+      "trigger": "doubleClick",
+      "action": { "type": "shortcut", "keys": ["Alt", "Tab"] }
+    },
+    {
+      "profile": "快意编程v1-全局",
+      "button": "menu",
+      "trigger": "click",
+      "action": "preserve"
+    },
+    {
+      "profile": "快意编程v1-全局",
+      "button": "left",
+      "trigger": "click",
+      "action": { "type": "key", "key": "Left" }
+    },
+    {
+      "profile": "快意编程v1-全局",
+      "button": "right",
+      "trigger": "click",
+      "action": { "type": "key", "key": "Right" }
+    },
+    {
+      "profile": "*",
+      "button": "digit0",
+      "trigger": "click",
+      "action": { "type": "key", "key": "0" }
+    },
+    {
+      "profile": "*",
+      "button": "digit1",
+      "trigger": "click",
+      "action": { "type": "key", "key": "1" }
+    },
+    {
+      "profile": "*",
+      "button": "digit2",
+      "trigger": "click",
+      "action": { "type": "key", "key": "2" }
+    },
+    {
+      "profile": "*",
+      "button": "digit3",
+      "trigger": "click",
+      "action": { "type": "key", "key": "3" }
+    },
+    {
+      "profile": "*",
+      "button": "digit4",
+      "trigger": "click",
+      "action": { "type": "key", "key": "4" }
+    },
+    {
+      "profile": "*",
+      "button": "digit5",
+      "trigger": "click",
+      "action": { "type": "key", "key": "5" }
+    },
+    {
+      "profile": "*",
+      "button": "digit6",
+      "trigger": "click",
+      "action": { "type": "key", "key": "6" }
+    },
+    {
+      "profile": "*",
+      "button": "digit7",
+      "trigger": "click",
+      "action": { "type": "key", "key": "7" }
+    },
+    {
+      "profile": "*",
+      "button": "digit8",
+      "trigger": "click",
+      "action": { "type": "key", "key": "8" }
+    },
+    {
+      "profile": "*",
+      "button": "digit9",
+      "trigger": "click",
+      "action": { "type": "key", "key": "9" }
+    },
+    {
+      "profile": "*",
+      "button": "delete",
+      "trigger": "click",
+      "action": { "type": "key", "key": "Backspace" }
+    },
+    {
+      "profile": "快意编程v1-Grok Bot",
+      "button": "left",
+      "trigger": "click",
+      "capability": "previousBot"
+    },
+    {
+      "profile": "快意编程v1-Grok Bot",
+      "button": "right",
+      "trigger": "click",
+      "capability": "nextBot"
+    },
+    {
+      "profile": "快意编程v1-Grok Bot",
+      "button": "menu",
+      "trigger": "click",
+      "action": "preserve"
+    },
+    {
+      "profile": "快意编程v1-WorkBuddy",
+      "button": "left",
+      "trigger": "click",
+      "capability": "previousTask"
+    },
+    {
+      "profile": "快意编程v1-WorkBuddy",
+      "button": "right",
+      "trigger": "click",
+      "capability": "nextTask"
+    },
+    {
+      "profile": "快意编程v1-WorkBuddy",
+      "button": "menu",
+      "trigger": "click",
+      "capability": "search"
+    },
+    {
+      "profile": "快意编程v1-企业微信",
+      "button": "menu",
+      "trigger": "click",
+      "capability": "search"
+    },
+    {
+      "profile": "快意编程v1-企业微信",
+      "button": "left",
+      "trigger": "click",
+      "capability": "previousChat"
+    },
+    {
+      "profile": "快意编程v1-企业微信",
+      "button": "right",
+      "trigger": "click",
+      "capability": "nextChat"
+    },
+    {
+      "profile": "快意编程v1-企业微信",
+      "button": "volumeUp",
+      "trigger": "click",
+      "capability": "previousNav"
+    },
+    {
+      "profile": "快意编程v1-企业微信",
+      "button": "volumeDown",
+      "trigger": "click",
+      "capability": "nextNav"
+    },
+    {
+      "profile": "快意编程v1-Chrome",
+      "button": "back",
+      "trigger": "click",
+      "capability": "back"
+    },
+    {
+      "profile": "快意编程v1-Chrome",
+      "button": "left",
+      "trigger": "click",
+      "capability": "previousTab"
+    },
+    {
+      "profile": "快意编程v1-Chrome",
+      "button": "right",
+      "trigger": "click",
+      "capability": "nextTab"
+    },
+    {
+      "profile": "快意编程v1-Chrome",
+      "button": "menu",
+      "trigger": "click",
+      "capability": "focusAddressBar"
+    },
+    {
+      "profile": "快意编程v1-Cursor",
+      "button": "menu",
+      "trigger": "click",
+      "capability": "goToFile"
+    },
+    {
+      "profile": "快意编程v1-Cursor",
+      "button": "left",
+      "trigger": "click",
+      "capability": "previousEditorTab"
+    },
+    {
+      "profile": "快意编程v1-Cursor",
+      "button": "right",
+      "trigger": "click",
+      "capability": "nextEditorTab"
+    },
+    {
+      "profile": "快意编程v1-Cursor",
+      "button": "confirm",
+      "trigger": "click",
+      "action": { "type": "key", "key": "Enter" }
+    },
+    {
+      "profile": "快意编程v1-Cursor",
+      "button": "confirm",
+      "trigger": "longPress",
+      "capability": "submitChat"
+    }
+  ],
+  "L2": [
+    {
+      "profile": "快意编程v1-Cursor",
+      "button": "menu",
+      "trigger": "longPress",
+      "capability": "openChat",
+      "status": "planned"
+    },
+    {
+      "button": "tv",
+      "trigger": "click",
+      "action": {
+        "type": "switchProfile",
+        "direction": "next",
+        "wrap": true
+      },
+      "status": "unused"
+    }
+  ]
+}

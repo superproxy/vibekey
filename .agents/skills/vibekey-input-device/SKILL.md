@@ -2,10 +2,10 @@
 name: vibekey-input-device
 description: >-
   Builds vibekey layers 01-04 and AxonKey application schemes
-  (axonkey-device-apps). Use when adding a remote model (rc003, arn9), creating
-  {产品}.axonkey-{device}.json, mapping voice when BLE mic is unsupported
-  (Win+H toggle), syncing mappings via axonkey-cli, or updating this skill /
-  应用方案.
+  (axonkey-device-apps). Use when adding a remote model (rc003, arn9, xmBt29 /
+  chinamobile), creating {产品}.axonkey-{device}.json, mapping voice when BLE
+  mic is unsupported (Win+H toggle), syncing mappings via axonkey-cli, or
+  updating this skill / 应用方案.
 ---
 
 # vibekey 输入设备 / 应用方案
@@ -34,7 +34,8 @@ description: >-
 | 方案 | 文件 | 语音 |
 | --- | --- | --- |
 | axonkey-rc003-apps | `快意编程v1.axonkey-rc003.json` | 未适配 / 保留 |
-| axonkey-arn9-apps | `快意编程v1.axonkey-arn9.json` | Win+H 开关录音（**当前使用**；宿主 kind 或仍为 rc003） |
+| axonkey-arn9-apps | `快意编程v1.axonkey-arn9.json` | Win+H（小米遥控侧；宿主 kind 或仍为 rc003） |
+| axonkey-xmBt29-apps | `快意编程v1.axonkey-xmBt29.json` | 原增强版 + 数字 0–9（kind=`xmBt29`；口语 chinamobile） |
 
 ## 原则
 
@@ -110,11 +111,24 @@ Set-Seq volumeUp click '[{"type":"shortcut","keys":["Mod","Shift","Tab"],"enable
 Set-Seq volumeDown click '[{"type":"shortcut","keys":["Mod","Tab"],"enabled":true}]'
 ```
 
+## xmBt29（原增强版 + 数字）
+
+= 原遥控键位方案增强版 + 数字区。AxonKey `kind`=`xmBt29`（口语 chinamobile）。相对 arn9 增量：数字键 + 删除。
+
+| 键（短名） | CLI button | 动作 |
+| --- | --- | --- |
+| digit0–9 | `xmBt29.digitN` | key `N` |
+| delete | `xmBt29.delete` | Backspace |
+| 公共键 | `cmiotA15.*`（power/voice/up…） | 同 arn9 应用层 |
+
+落地：`04/.../快意编程v1.axonkey-xmBt29.json`；同步脚本 `agents/sync_xmbt29.py`。  
+本机实例：`18ebc19fff90fc44-0`。CLI **不能**用短名 `up`，必须 `cmiotA15.up`。
+
 ## axonkey-cli（本机同步）
 
 CLI：`%LOCALAPPDATA%\Axonkey\axonkey-cli.exe`  
-本机实例（当前）：`18e7d7532e470190-0`（kind 可能显示 `rc003`，方案仍按 arn9）  
-PowerShell 会剥 JSON 引号，**必须**用 `ProcessStartInfo` 传 `--sequence`。
+本机实例：`18e7d7532e470190-0`（小米，kind 或为 `rc003`，方案 arn9）；`18ebc19fff90fc44-0`（移动 xmBt29）  
+PowerShell 会剥 JSON 引号，**必须**用 `ProcessStartInfo` 传 `--sequence`（或用 Python subprocess）。
 
 ### 查询
 
@@ -205,4 +219,5 @@ axonkey-cli mapping set --instance 18e7d7532e470190-0 --profile "快意编程v1-
 - [ ] Cursor：`confirm.longPress` = Mod+Enter；已 `axonkey-cli` 写入并回读
 - [ ] 全局：`home` 单击=Win+Tab；左/右=选窗；长按/双击=立刻上一/下一；已 cli 回读
 - [ ] 企微：左/右=Ctrl+Up/Down；音量±=Ctrl+Shift+Tab / Ctrl+Tab；已 cli 回读
+- [ ] xmBt29：digit0–9 / delete 已写入；CLI 用 `cmiotA15.*` / `xmBt29.digitN`
 - [ ] 改键后已更新 `agents/sync/sync-log.md`
