@@ -2,7 +2,8 @@
   "schema": "vibekey.binding/v1",
   "device": "xmBt29",
   "alias": ["chinamobile", "移动高清", "XM-BT-29"],
-  "note": "原增强版+数字：应用层键位同 arn9；增量 digit0-9→数字键，delete→Backspace",
+  "category": "数字键盘遥控器",
+  "note": "数字键盘遥控器：digit0-9 必备；delete→Backspace；公共键应用层映射",
   "L1": [
     {
       "profile": "快意编程v1-全局",

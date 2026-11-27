@@ -14,7 +14,8 @@ description: >-
 
 | 词 | 含义 |
 | --- | --- |
-| `device` / `deviceId` | **型号** |
+| 品类 | **数字键盘遥控器**（当前）→ **通用设备**（后续）；见 `01/种类.md` |
+| `device` / `deviceId` | **型号**（落在某一品类下） |
 | 应用方案 | key映射程序 × 遥控器型号 × 应用程序 |
 | 命名模板 | `axonkey-device-apps` |
 | 落地文件 | `{产品}.axonkey-{device}`；apps 在内容 |
@@ -31,11 +32,11 @@ description: >-
 
 ## 现成方案
 
-| 方案 | 文件 | 语音 |
-| --- | --- | --- |
-| axonkey-rc003-apps | `快意编程v1.axonkey-rc003.json` | 未适配 / 保留 |
-| axonkey-arn9-apps | `快意编程v1.axonkey-arn9.json` | Win+H（小米遥控侧；宿主 kind 或仍为 rc003） |
-| axonkey-xmBt29-apps | `快意编程v1.axonkey-xmBt29.json` | 原增强版 + 数字 0–9（kind=`xmBt29`；口语 chinamobile） |
+| 方案 | 品类 | 文件 | 语音 |
+| --- | --- | --- | --- |
+| axonkey-xmBt29-apps | **数字键盘遥控器** | `快意编程v1.axonkey-xmBt29.json` | Win+H + 数字 0–9（**当前**；kind=`xmBt29`） |
+| axonkey-arn9-apps | 通用设备 | `快意编程v1.axonkey-arn9.json` | Win+H（小米侧沿用；后续品类） |
+| axonkey-rc003-apps | 通用设备 | `快意编程v1.axonkey-rc003.json` | 未适配 / 存档 |
 
 ## 原则
 
@@ -111,15 +112,16 @@ Set-Seq volumeUp click '[{"type":"shortcut","keys":["Mod","Shift","Tab"],"enable
 Set-Seq volumeDown click '[{"type":"shortcut","keys":["Mod","Tab"],"enabled":true}]'
 ```
 
-## xmBt29（原增强版 + 数字）
+## xmBt29（数字键盘遥控器）
 
-= 原遥控键位方案增强版 + 数字区。AxonKey `kind`=`xmBt29`（口语 chinamobile）。相对 arn9 增量：数字键 + 删除。
+品类：**数字键盘遥控器**（不是通用设备；通用设备后续另案）。  
+AxonKey `kind`=`xmBt29`（口语 chinamobile）。数字 0–9 为本品类核心键。
 
 | 键（短名） | CLI button | 动作 |
 | --- | --- | --- |
-| digit0–9 | `xmBt29.digitN` | key `N` |
+| digit0–9 | `xmBt29.digitN` | key `N`（必备） |
 | delete | `xmBt29.delete` | Backspace |
-| 公共键 | `cmiotA15.*`（power/voice/up…） | 同 arn9 应用层 |
+| 公共键 | `cmiotA15.*`（power/voice/up…） | 应用层映射 |
 
 落地：`04/.../快意编程v1.axonkey-xmBt29.json`；同步脚本 `agents/sync_xmbt29.py`。  
 本机实例：`18ebc19fff90fc44-0`。CLI **不能**用短名 `up`，必须 `cmiotA15.up`。
@@ -219,5 +221,6 @@ axonkey-cli mapping set --instance 18e7d7532e470190-0 --profile "快意编程v1-
 - [ ] Cursor：`confirm.longPress` = Mod+Enter；已 `axonkey-cli` 写入并回读
 - [ ] 全局：`home` 单击=Win+Tab；左/右=选窗；长按/双击=立刻上一/下一；已 cli 回读
 - [ ] 企微：左/右=Ctrl+Up/Down；音量±=Ctrl+Shift+Tab / Ctrl+Tab；已 cli 回读
+- [ ] 品类：xmBt29=数字键盘遥控器（当前）；通用设备后续
 - [ ] xmBt29：digit0–9 / delete 已写入；CLI 用 `cmiotA15.*` / `xmBt29.digitN`
 - [ ] 改键后已更新 `agents/sync/sync-log.md`

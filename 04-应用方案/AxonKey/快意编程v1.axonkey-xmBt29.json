@@ -1878,20 +1878,19 @@
     "showRemoteKeyGrid": true
   },
   "device": "xmBt29",
+  "category": "数字键盘遥控器",
   "alias": [
     "chinamobile",
     "移动高清",
     "XM-BT-29",
-    "RC-313",
-    "原增强版+数字"
+    "RC-313"
   ],
-  "baseScheme": "arn9",
   "voice": {
     "status": "win-h-toggle",
-    "note": "原增强版：公共键同 arn9（voice.click=Win+H）；增量仅数字区"
+    "note": "数字键盘遥控器：voice.click=Win+H；digit0-9 为本品类核心"
   },
   "extraButtons": {
-    "digit0-9": "type 0-9",
+    "digit0-9": "type 0-9 (required)",
     "delete": "Backspace",
     "mute/settings/channelUp/channelDown/m": "preserve"
   },

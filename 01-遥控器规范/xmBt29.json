@@ -2,13 +2,14 @@
   "schema": "vibekey.remote-spec/v1",
   "device": {
     "deviceId": "xmBt29",
+    "category": "数字键盘遥控器",
     "alias": ["chinamobile", "移动高清", "XM-BT-29", "RC-313"],
     "axonkeyKind": "xmBt29"
   },
   "tier": "L1",
   "voice": {
     "status": "win-h-toggle",
-    "note": "应用层与 arn9 一致：voice.click = Win+H；设备另支持 cmiot-a15 BLE 语音"
+    "note": "应用层 voice.click = Win+H；设备另支持 cmiot-a15 BLE 语音"
   },
   "sharedMappings": [
     { "button": "up", "trigger": "click", "action": { "type": "wheel", "direction": "up" } },

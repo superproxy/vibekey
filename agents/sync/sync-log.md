@@ -13,4 +13,5 @@
 | 2026-11-17 | 企微左右+音量 | 左/右=Ctrl+Left/Right 切聊天；音量±=Ctrl+Tab/Shift+Tab 切功能分类 |
 | 2026-11-17 | 企微改上下箭头 | 左/右=Ctrl+Up/Down 切聊天 |
 | 2026-11-17 | 企微音量方向对调 | 音量+=Ctrl+Shift+Tab，音量-=Ctrl+Tab |
-| 2026-11-27 | xmBt29/chinamobile 方案 | 原增强版+数字：自 arn9 生成 `快意编程v1.axonkey-xmBt29.json`；digit0–9→数字、delete→Backspace；cli 写入 `18ebc19fff90fc44-0` |
+| 2026-11-27 | xmBt29/chinamobile 方案 | 数字键盘遥控器：生成 `快意编程v1.axonkey-xmBt29.json`；digit0–9→数字、delete→Backspace；cli 写入 `18ebc19fff90fc44-0` |
+| 2026-11-27 | 品类纠正 | xmBt29 归「数字键盘遥控器」；「通用设备」为后续品类（arn9/rc003），不再称原增强版 |

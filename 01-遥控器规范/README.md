@@ -4,9 +4,9 @@
 
 | 文件 | 职责 |
 | --- | --- |
-| `种类.md` | 型号目录 |
-| `rc003.md` / `rc003.json` | 型号 rc003（语音未适配） |
-| `arn9.md` / `arn9.json` | 型号 arn9（语音→Win+H） |
-| `xmBt29.md` / `xmBt29.json` | 型号 xmBt29（移动/chinamobile；数字键） |
+| `种类.md` | 品类 + 型号目录（数字键盘遥控器 → 通用设备） |
+| `xmBt29.md` / `xmBt29.json` | **数字键盘遥控器** · xmBt29（当前） |
+| `rc003.md` / `rc003.json` | 通用设备 · rc003（后续/存档） |
+| `arn9.md` / `arn9.json` | 通用设备 · arn9（后续/小米侧沿用） |
 
-`device` / `deviceId` = 型号。
+`device` / `deviceId` = 型号；品类见 `种类.md`。
